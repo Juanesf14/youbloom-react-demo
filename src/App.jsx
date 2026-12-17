@@ -1,4 +1,18 @@
+import { Navigate, Route, Routes } from 'react-router';
+import ProtectedRoute from './components/ProtectedRoute'
+import LoginPage from './pages/LoginPage';
+import MainPage from './pages/MainPage';
+import DetailPage from './pages/DetailPage';
 
 export default function App() {
-  return <h1 className="p-8 text-3xl font-bold text-blue-600">Youbloom React Demo</h1>
+  return (
+    <Routes>
+      <Route path="/login" element={<LoginPage />} />
+      <Route element={<ProtectedRoute />}>
+        <Route path="/" element={<MainPage />} />
+        <Route path="/users/:id" element={<DetailPage />} />
+      </Route>
+      <Route path="*" element={<Navigate to="/" replace />} />
+    </Routes>
+  );
 }
