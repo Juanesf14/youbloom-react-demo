@@ -8,4 +8,4 @@ async function request(path) {
     return response.json();
 }
 export const getUsers = () => request('/users');
-export const getUsersById = (id) => request(`/users/${id}`)
+export const getUserById = (id) => request(`/users/${id}`);

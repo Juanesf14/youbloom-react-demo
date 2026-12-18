@@ -22,7 +22,7 @@ export default function MainPage() {
                     <div className="flex items-center gap-4">
                         <span className="hidden text-sm text-slate-500 sm:inline">{phone}</span>
                         <button
-                            expor type="button"
+                            type="button"
                             onClick={logout}
                             className="text-sm font-medium text-slate-600 hover:text-red-600"
                         >
