@@ -16,12 +16,12 @@ a searchable list of users from JSONPlaceholder, and a user detail page.
 
 React 19, Vite, React Router 7, Context API, Tailwind CSS 4, Jest, React Testing Library
 
-## Getting started
+## start
 
 Requirements: Node.js 20.19+ and npm.
 
 ~~~bash
-git clone https://github.com/YOUR_USER/youbloom-react-demo.git
+git clone https://github.com/Juanesf14/youbloom-react-demo.git
 cd youbloom-react-demo
 npm install
 npm run dev
