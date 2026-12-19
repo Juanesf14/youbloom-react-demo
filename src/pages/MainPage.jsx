@@ -15,7 +15,7 @@ export default function MainPage() {
     const filteredUsers = useMemo(() => filterUsers(users ?? [], query), [users, query]);
 
     return (
-        <div className="min-h-screen bg-slate-100">
+        <div className="min-h-screen bg-wine">
             <header className="bg-white shadow-sm">
                 <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-4">
                     <h1 className="text-xl font-semibold text-slate-800">Users</h1>
@@ -39,7 +39,7 @@ export default function MainPage() {
                 {error && <ErrorMessage message={error} onRetry={retry} />}
 
                 {!loading && !error && filteredUsers.length === 0 && (
-                    <p className="mt-10 text-center text-slate-500">No users match "{query}".</p>
+                    <p className="mt-10 text-center text-rose-100">No users match "{query}".</p>
                 )}
 
                 {!loading && !error && filteredUsers.length > 0 && (
