@@ -12,15 +12,14 @@ export default function DetailPage() {
     const { data: user, loading, error, retry } = useFetch(fetchUser);
 
     return (
-        <div className="min-h-screen bg-slate-100">
+        <div className="min-h-screen bg-wine">
             <main className="mx-auto max-w-3xl px-4 py-6">
-                <Link to="/" className="text-sm font-medium text-blue-600 hover:underline">
+                <Link to="/" className="text-sm font-medium text-rose-100 hover:underline">
                     &larr; Back to users
                 </Link>
 
                 {loading && <Loader />}
                 {error && <ErrorMessage message={error} onRetry={retry} />}
-
                 {!loading && !error && user && (
                     <article className="mt-4 rounded-2xl bg-white p-6 shadow-sm">
                         <h1 className="text-2xl font-semibold text-slate-800">{user.name}</h1>
