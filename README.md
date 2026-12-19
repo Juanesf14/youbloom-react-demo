@@ -53,11 +53,10 @@ src/
 
 ## Design decisions
 
-- Context API** instead of Redux: the only shared state is the session.
-- Client-side search**: the API returns 10 users, so filtering in memory is instant.
-- Detail fetched by id: `/users/:id` works on refresh and as a direct link.
-- useFetch hook: one place for loading, error and retry logic, with cleanup to avoid race conditions.
-
+- **Context API** instead of Redux: the only shared state is the session.
+- **Client-side search**: the API returns 10 users, so filtering in memory is instant.
+- **Detail fetched by id**: `/users/:id` works on refresh and as a direct link.
+- **useFetch hook**: one place for loading, error and retry logic, with cleanup to avoid race conditions.
 ## Testing
 
 Unit tests cover the phone validator, the search filter and the login flow
